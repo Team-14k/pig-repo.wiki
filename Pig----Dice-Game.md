@@ -28,3 +28,22 @@ React, GitFlow를 통한 Pig-Dice Game 만들기
 
 --- 
 
+## 설계 및 Issue
+---
+**설계 환경** : React, Redux-toolkit
+
+<br/>
+
+###  Work Flow
+---
+* 개요, 요구사항 확립 
+    -  Readme.md, wiki 작성
+* 디자인 설계 
+     -  피그마 
+* 마크업 구현
+    - 컴포넌트 별 마크업 작성
+* 기능 설계 및 구현
+    - 주사위 돌리기 구현
+    - Hold 구현
+    - 1이 나왔을 때, User 변경 및 누적값 초기화
+
